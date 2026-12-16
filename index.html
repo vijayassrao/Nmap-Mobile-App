@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a111b" />
+    <title>Nmap Atlas · Report viewer</title>
+    <link rel="manifest" href="app.webmanifest" />
+    <link rel="apple-touch-icon" href="192.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <strong
+        ><img src="192.png" width="38" alt="" />Nmap <span>Atlas</span></strong
+      ><button id="import">Import XML</button
+      ><input
+        type="file"
+        accept=".xml,text/xml,application/xml"
+        hidden
+        id="file"
+      />
+    </header>
+    <main>
+      <section class="hero">
+        <small id="kind">SAMPLE REPORT</small>
+        <h1 id="name"></h1>
+        <div id="date"></div>
+        <div id="stats"></div>
+      </section>
+      <nav></nav>
+      <section id="hosts">
+        <div class="filters">
+          <input
+            type="search"
+            id="query"
+            placeholder="Search inventory"
+            aria-label="Search inventory"
+          /><select id="filter" aria-label="Host status">
+            <option>All hosts</option>
+            <option>Up</option>
+            <option>Down</option>
+            <option>Unknown</option>
+          </select>
+        </div>
+        <div id="list"></div>
+      </section>
+      <section hidden id="report" class="card">
+        <h2>Create report</h2>
+        <label>Report title<input id="title" maxlength="100" /></label>
+        <label
+          >Prepared by<input
+            id="author"
+            maxlength="80"
+            placeholder="Name or team"
+        /></label>
+        <label
+          >Summary<textarea
+            rows="4"
+            id="notes"
+            maxlength="3000"
+            placeholder="Add observations and follow-up actions"
+          ></textarea>
+        </label>
+        <label
+          ><input type="checkbox" id="scope" /> Only hosts matching current
+          filters <span id="count"></span
+        ></label>
+        <label
+          ><input type="checkbox" id="detail" checked /> Include host and port
+          details</label
+        >
+        <p id="warning"></p>
+        <div class="actions">
+          <button id="save">Save PDF</button>
+          <button id="share">Share PDF</button>
+        </div>
+        <p role="status" id="msg"></p>
+      </section>
+      <section hidden id="guide" class="card">
+        <h2>User guide</h2>
+        <h3>1. Open a report</h3>
+        Explore the fictional sample or tap Import XML. Choose an existing Nmap
+        XML file you have permission to review, up to 5 MB. The new file
+        replaces the current view and clears the report form. Your file stays in
+        memory. Reload to clear it and restore the sample.
+        <h3>2. Review the inventory</h3>
+        Up and down refer to the file’s recorded status. Totals cover host
+        records in the file and individually listed open ports. Grouped ports
+        appear separately in host details. Operating systems are estimates. The
+        radar is decorative. Atlas never contacts the hosts.
+        <h3>3. Find a host</h3>
+        Use the status menu or search by name, address, OS, service, product or
+        port. Tap a row to see its recorded details. Clear the search and choose
+        All hosts to reset.
+        <h3>4. Make a PDF</h3>
+        In Report, edit the title, author and summary. Choose filtered hosts to
+        narrow the scope. Uncheck details for a summary without individual host
+        rows. Check the title and notes for sensitive data. Save PDF creates a
+        local copy. Share PDF opens your device’s share sheet where supported.
+        Otherwise, save and share from Files.
+        <h3>5. Install and use offline</h3>
+        On an HTTPS deployment, open the browser menu in Chrome on Android or
+        Share in Safari on iPhone, then Add to Home Screen. Let the first load
+        finish before disconnecting. Only the app files are cached. Reopen your
+        XML each session.
+        <p>
+          Atlas 1.0.0 · Independent report viewer. Unaffiliated with the Nmap
+          Project.
+        </p>
+      </section>
+    </main>
+    <script src="pdf-lib.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
