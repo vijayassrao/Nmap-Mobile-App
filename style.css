@@ -316,3 +316,4 @@ label textarea {
     display: none;
   }
 }
+@media (max-width: 410px) {header strong {font-size: 16px; gap: 3px;white-space:nowrap} header img {width:28px} } @media(max-width:350px){header img{display:none}}

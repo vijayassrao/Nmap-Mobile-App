@@ -1,6 +1,10 @@
-# Nmap Atlas 1.0.0
+# Nmap Mobile App 1.0.1
 
 Independent mobile report viewer for existing Nmap XML. No affiliation with the Nmap Project. The app makes no requests to listed hosts. Keep real XML and generated PDFs out of public repositories.
+
+[User guide](Guide.md) · [Sample PDF](downloads/v1.0.1/Sample-report.pdf) · [Standalone HTML](downloads/v1.0.1/Nmap-Mobile-App.html) · [Version history](CHANGELOG.md)
+
+To use the standalone app, open the HTML link, choose **Download raw file**, and open the saved file in a browser. For home screen installation, see the guide.
 
 ## Getting started
 
@@ -15,7 +19,7 @@ Open index.html locally for basic use. For offline installation, serve the app f
 
 ## Feature coverage
 
-| Feature family | Atlas support |
+| Feature family | App support |
 | --- | --- |
 | XML reports | Reads host records from nmaprun. Other output formats are unsupported. |
 | Host inventory | First hostname, addresses and recorded state |

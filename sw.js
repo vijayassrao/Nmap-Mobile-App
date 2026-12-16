@@ -1,4 +1,4 @@
-const version = "atlas-1.0.0";
+const version = "atlas-1.0.1";
 const assets = [
   "./",
   "index.html",

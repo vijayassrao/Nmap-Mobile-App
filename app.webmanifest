@@ -1,1 +1,1 @@
-{"name":"Nmap Atlas","short_name":"Atlas","start_url":"./","display":"standalone","background_color":"#0a111b","theme_color":"#0a111b","icons":[{"src":"192.png","sizes":"192x192","type":"image/png"},{"src":"512.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Nmap Mobile App","short_name":"Nmap Mobile","start_url":"./","display":"standalone","background_color":"#0a111b","theme_color":"#0a111b","icons":[{"src":"192.png","sizes":"192x192","type":"image/png"},{"src":"512.png","sizes":"512x512","type":"image/png"}]}

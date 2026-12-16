@@ -227,7 +227,7 @@ async function buildPDF() {
     y = 752;
     page.drawRectangle({ x: 0, y: 784, width: 595, height: 58, color: ink });
     page.drawText(
-      "NMAP   /   ATLAS                                      INVENTORY REPORT",
+      "NMAP MOBILE APP                                       INVENTORY REPORT",
       { x: 42, y: 807, font: bold, size: 12, color: rgb(0.5, 1, 0.86) },
     );
     page.drawText(
@@ -322,7 +322,7 @@ async function buildPDF() {
       if (!h.ports.length) await line("No individual ports listed");
       for (const p of h.ports) await line(p.join("     |     "));
     }
-  return new File([await doc.save()], "Atlas-report.pdf", {
+  return new File([await doc.save()], "Nmap-Mobile-App-report.pdf", {
     type: "application/pdf",
   });
 }
