@@ -1,5 +1,8 @@
 # Nmap Mobile App 1.0.1
 
+**[Open the report viewer in your browser](https://vijayassrao.github.io/nmap-report/)** — try the included synthetic report without installing anything. The viewer reads existing reports locally and does not run scans.
+
+
 Independent mobile report viewer for existing Nmap XML. No affiliation with the Nmap Project. The app makes no requests to listed hosts. Keep real XML and generated PDFs out of public repositories.
 
 [User guide](Guide.md) · [Sample PDF](downloads/v1.0.1/Sample-report.pdf) · [Standalone HTML](downloads/v1.0.1/Nmap-Mobile-App.html) · [Version history](CHANGELOG.md)
